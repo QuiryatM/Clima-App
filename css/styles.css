@@ -1,0 +1,389 @@
+/*
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(
+        to bottom,
+        #87ceeb,
+        #dff6ff
+    );
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    width: 400px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.2);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.weather-card {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.weather-card h2 {
+    margin-bottom: 10px;
+}
+
+.temperature {
+    font-size: 2rem;
+    font-weight: bold;
+}
+*/
+
+/* ==========================
+   VARIABLES GLOBALES
+========================== */
+
+:root {
+    --primary-color: #4f9cf9;
+    --primary-dark: #2b6cb0;
+
+    --background-start: #0f172a;
+    --background-end: #1e3a8a;
+
+    --text-primary: #ffffff;
+    --text-secondary: #dbeafe;
+
+    --card-background: rgba(255, 255, 255, 0.12);
+
+    --error-color: #ef4444;
+
+    --border-radius: 20px;
+
+    --shadow:
+        0 8px 32px rgba(0, 0, 0, 0.25);
+}
+
+/* ==========================
+   RESET
+========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:
+        "Segoe UI",
+        Tahoma,
+        Geneva,
+        Verdana,
+        sans-serif;
+
+    min-height: 100vh;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--background-start),
+            var(--background-end)
+        );
+
+    color: var(--text-primary);
+}
+
+/* ==========================
+   CONTENEDOR PRINCIPAL
+========================== */
+
+.app-container {
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    padding: 2rem;
+
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+.app-header {
+    text-align: center;
+}
+
+.app-title {
+    font-size: 2.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.app-subtitle {
+    color: var(--text-secondary);
+    font-size: 1rem;
+}
+
+/* ==========================
+   BUSCADOR
+========================== */
+
+.search-container {
+    display: flex;
+    gap: 1rem;
+}
+
+.search-input {
+    flex: 1;
+
+    padding: 1rem;
+
+    border: none;
+
+    border-radius: 12px;
+
+    outline: none;
+
+    font-size: 1rem;
+}
+
+.search-button {
+    padding: 1rem 2rem;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: var(--primary-color);
+
+    color: white;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.search-button:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+/* ==========================
+   LOADING
+========================== */
+
+.loading {
+    text-align: center;
+
+    padding: 1rem;
+
+    border-radius: var(--border-radius);
+
+    background: var(--card-background);
+
+    backdrop-filter: blur(10px);
+
+    box-shadow: var(--shadow);
+}
+
+/* ==========================
+   MENSAJES ERROR
+========================== */
+
+.error-container {
+    text-align: center;
+
+    padding: 1rem;
+
+    border-radius: var(--border-radius);
+
+    background: rgba(239, 68, 68, 0.15);
+
+    border: 1px solid rgba(239, 68, 68, 0.4);
+
+    color: #fecaca;
+}
+
+/* ==========================
+   CLASE UTILITARIA
+========================== */
+
+.hidden {
+    display: none;
+}
+
+/* ==========================
+   WEATHER CARD
+========================== */
+
+.weather-card {
+    background: var(--card-background);
+
+    backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+    border-radius: var(--border-radius);
+
+    padding: 2rem;
+
+    box-shadow: var(--shadow);
+}
+
+/* ==========================
+   CABECERA TARJETA
+========================== */
+
+.weather-header {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 2rem;
+}
+
+.city-name {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.weather-icon {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+/* ==========================
+   TEMPERATURA PRINCIPAL
+========================== */
+
+.temperature-section {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.temperature {
+    font-size: 4rem;
+    font-weight: bold;
+}
+
+.weather-description {
+    margin-top: 0.5rem;
+
+    color: var(--text-secondary);
+
+    font-size: 1.1rem;
+}
+
+/* ==========================
+   GRID DE DATOS
+========================== */
+
+.weather-details {
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fit,
+            minmax(180px, 1fr)
+        );
+
+    gap: 1rem;
+}
+
+/* ==========================
+   TARJETAS INTERNAS
+========================== */
+
+.detail-card {
+    background: rgba(255, 255, 255, 0.08);
+
+    padding: 1rem;
+
+    border-radius: 12px;
+
+    text-align: center;
+}
+
+.detail-title {
+    color: var(--text-secondary);
+
+    margin-bottom: 0.5rem;
+
+    font-size: 0.9rem;
+}
+
+.detail-value {
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+/* ==========================
+   FECHA ACTUALIZACIÓN
+========================== */
+
+.last-update {
+    margin-top: 2rem;
+
+    text-align: center;
+
+    color: var(--text-secondary);
+
+    font-size: 0.9rem;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+.app-footer {
+    text-align: center;
+
+    color: var(--text-secondary);
+
+    padding-bottom: 1rem;
+}
+
+.forecast-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fit,
+            minmax(140px, 1fr)
+        );
+
+    gap: 1rem;
+
+    margin-top: 1rem;
+}

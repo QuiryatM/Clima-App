@@ -1,0 +1,171 @@
+<!--
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+
+    <link rel="stylesheet" href="src/css/styles.css">
+    <link rel="stylesheet" href="src/css/responsive.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>🌤️ Consulta el Clima</h1>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Ingresa una ciudad"
+            >
+
+            <button id="searchBtn">
+                Buscar
+            </button>
+        </div>
+
+        <div id="weatherContainer"></div>
+
+    </div>
+
+    <script type="module" src="src/js/main.js"></script>
+
+</body>
+</html>
+-->
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Weather Dashboard</title>
+
+    <!-- Estilos principales -->
+    <link
+        rel="stylesheet"
+        href="./css/styles.css"
+    >
+
+    <!-- Estilos responsive -->
+    <link
+        rel="stylesheet"
+        href="./css/responsive.css"
+    >
+</head>
+
+<body>
+
+    <!-- CONTENEDOR PRINCIPAL -->
+    <main class="app-container">
+
+        <!-- CABECERA -->
+        <header class="app-header">
+
+            <h1 class="app-title">
+                🌤️ Clima Dashboard
+            </h1>
+
+            <p class="app-subtitle">
+                Consulta el clima actual de cualquier ciudad.
+            </p>
+
+        </header>
+
+        <!-- BUSCADOR -->
+        <section
+            class="search-section"
+            aria-label="Buscar ciudad"
+        >
+
+            <div class="search-container">
+
+                <input
+                    type="text"
+                    id="cityInput"
+                    class="search-input"
+                    placeholder="Ejemplo: Barranquilla"
+                    autocomplete="off"
+                >
+
+                <button
+                    id="searchButton"
+                    class="search-button"
+                >
+                    Buscar
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- ESTADO DE CARGA -->
+        <section
+            id="loading"
+            class="loading hidden"
+        >
+
+            <p>
+                Consultando información meteorológica...
+            </p>
+
+        </section>
+
+        <!-- MENSAJES DE ERROR -->
+        <section
+            id="errorContainer"
+            class="error-container hidden"
+        >
+
+            <p id="errorMessage"></p>
+
+        </section>
+
+        <!-- TARJETA DEL CLIMA -->
+        <section
+            id="weatherContainer"
+            class="weather-container"
+        >
+
+            <!--
+                ui.js renderizará aquí:
+
+                - Ciudad
+                - Temperatura
+                - Sensación térmica
+                - Humedad
+                - Viento
+                - Estado
+                - Hora actualización
+                - Icono dinámico
+            -->
+
+        </section>
+
+        <!-- PIE DE PÁGINA -->
+        <footer class="app-footer">
+
+            <p>
+                Clima Dashboard | Open-Meteo API
+            </p>
+
+        </footer>
+
+    </main>
+
+    <!-- Punto de entrada de la aplicación -->
+    <script
+        type="module"
+        src="./js/main.js"
+    ></script>
+
+</body>
+</html>

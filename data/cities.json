@@ -1,0 +1,82 @@
+[
+    {
+        "name": "Barranquilla",
+        "country": "Colombia"
+    },
+    {
+        "name": "Bogotá",
+        "country": "Colombia"
+    },
+    {
+        "name": "Medellín",
+        "country": "Colombia"
+    },
+    {
+        "name": "Cali",
+        "country": "Colombia"
+    },
+    {
+        "name": "Cartagena",
+        "country": "Colombia"
+    },
+    {
+        "name": "Santa Marta",
+        "country": "Colombia"
+    },
+    {
+        "name": "Bucaramanga",
+        "country": "Colombia"
+    },
+    {
+        "name": "Ciudad de México",
+        "country": "México"
+    },
+    {
+        "name": "Buenos Aires",
+        "country": "Argentina"
+    },
+    {
+        "name": "Santiago",
+        "country": "Chile"
+    },
+    {
+        "name": "Lima",
+        "country": "Perú"
+    },
+    {
+        "name": "Madrid",
+        "country": "España"
+    },
+    {
+        "name": "Barcelona",
+        "country": "España"
+    },
+    {
+        "name": "París",
+        "country": "Francia"
+    },
+    {
+        "name": "Londres",
+        "country": "Reino Unido"
+    },
+    {
+        "name": "Nueva York",
+        "country": "Estados Unidos"
+    },
+    {
+        "name": "Los Ángeles",
+        "country": "Estados Unidos"
+    },
+    {
+        "name": "Tokio",
+        "country": "Japón"
+    },
+    {
+        "name": "Roma",
+        "country": "Italia"
+    },
+    {
+        "name": "Berlín",
+        "country": "Alemania"
+    }
+]
